@@ -9,7 +9,7 @@ git merge upstream/main` would conflict with local edits there.
 
 | What | Where |
 |---|---|
-| MCP endpoint (Streamable HTTP) | `http://192.168.20.15:8765/mcp` (LAN), `https://inventory.brbjr.com/mcp` (public, NPM Custom Location) |
+| MCP endpoint (Streamable HTTP) | `http://192.168.20.15:8765/mcp` (LAN), `https://inventory.brbjr.com/mcp` (NPM Custom Location; since 2026-12-22 only from Anthropic's published ranges, home and VPN. Homebox itself is home + VPN only) |
 | Homebox it talks to | `http://192.168.20.15:3100` (see `/mnt/user/appdata/homebox/README.md`) |
 | Source checkout | `/mnt/user/appdata/homebox_mcp/` (`git clone` of `https://github.com/brbjr1/homebox_mcp`, `main` branch) |
 | Secrets/config | `/mnt/user/appdata/homebox_mcp/.env` (chmod 600, **git-ignored** — confirmed with `git check-ignore .env`) |
